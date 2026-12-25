@@ -1,0 +1,229 @@
+{
+  "updated_at": "2026-12-25T05:59:50.139752Z",
+  "date_from": "2026-12-18",
+  "date_to": "2026-12-25",
+  "total_keywords": 32,
+  "avg_position": 24.3,
+  "top10_count": 10,
+  "movers_up": [
+    {
+      "keyword": "icon gym",
+      "position": 13,
+      "position_7d_ago": 22,
+      "delta": 9,
+      "volume": 20,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "beginner exercise classes near me",
+      "position": 45,
+      "position_7d_ago": 52,
+      "delta": 7,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/mobility-class/"
+    },
+    {
+      "keyword": "personal training setia alam",
+      "position": 32,
+      "position_7d_ago": 37,
+      "delta": 5,
+      "volume": 0,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "zumba or dance fitness",
+      "position": 30,
+      "position_7d_ago": 35,
+      "delta": 5,
+      "volume": 0,
+      "landing_page": "https://iconfit.asia/zumba-classes-vs-dance-fitness-which-is-better-for-women/"
+    },
+    {
+      "keyword": "gym setia alam",
+      "position": 30,
+      "position_7d_ago": 32,
+      "delta": 2,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "fitness setia alam",
+      "position": 31,
+      "position_7d_ago": 32,
+      "delta": 1,
+      "volume": 140,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "iconfit malaysia",
+      "position": 9,
+      "position_7d_ago": 10,
+      "delta": 1,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/contact-us/"
+    },
+    {
+      "keyword": "iconfit fitness",
+      "position": 5,
+      "position_7d_ago": 6,
+      "delta": 1,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/"
+    }
+  ],
+  "movers_down": [
+    {
+      "keyword": "iconfit near me",
+      "position": 27,
+      "position_7d_ago": 1,
+      "delta": -26,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "icon fit gym",
+      "position": 19,
+      "position_7d_ago": 1,
+      "delta": -18,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "fitness shah alam",
+      "position": 37,
+      "position_7d_ago": 29,
+      "delta": -8,
+      "volume": 50,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "icon fit",
+      "position": 8,
+      "position_7d_ago": 1,
+      "delta": -7,
+      "volume": 40,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "local women gym setia alam",
+      "position": 48,
+      "position_7d_ago": 42,
+      "delta": -6,
+      "volume": 0,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "mobility classes",
+      "position": 35,
+      "position_7d_ago": 32,
+      "delta": -3,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/mobility-class/"
+    },
+    {
+      "keyword": "beginner gym shah alam",
+      "position": 51,
+      "position_7d_ago": 48,
+      "delta": -3,
+      "volume": 0,
+      "landing_page": "https://iconfit.asia/fitness-classes/"
+    },
+    {
+      "keyword": "iconfit fitness setia alam",
+      "position": 4,
+      "position_7d_ago": 1,
+      "delta": -3,
+      "volume": 0,
+      "landing_page": "https://iconfit.asia/"
+    }
+  ],
+  "opportunities": [
+    {
+      "keyword": "setia alam fitness",
+      "position": 28,
+      "position_7d_ago": 29,
+      "delta": 1,
+      "volume": 110,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "icon gym",
+      "position": 13,
+      "position_7d_ago": 22,
+      "delta": 9,
+      "volume": 20,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "iconfit near me",
+      "position": 27,
+      "position_7d_ago": 1,
+      "delta": -26,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "gym setia alam",
+      "position": 30,
+      "position_7d_ago": 32,
+      "delta": 2,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "iconfit gym",
+      "position": 11,
+      "position_7d_ago": 9,
+      "delta": -2,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/"
+    },
+    {
+      "keyword": "icon fit gym",
+      "position": 19,
+      "position_7d_ago": 1,
+      "delta": -18,
+      "volume": 10,
+      "landing_page": "https://iconfit.asia/"
+    }
+  ],
+  "selected": {
+    "total": 4,
+    "top10_count": 0,
+    "avg_position": 35.0,
+    "keywords": [
+      {
+        "keyword": "setia alam fitness",
+        "position": 28,
+        "position_7d_ago": 29,
+        "delta": 1,
+        "volume": 110,
+        "landing_page": "https://iconfit.asia/"
+      },
+      {
+        "keyword": "setia alam gym",
+        "position": 33,
+        "position_7d_ago": 33,
+        "delta": 0,
+        "volume": 1300,
+        "landing_page": "https://iconfit.asia/"
+      },
+      {
+        "keyword": "gym in setia alam",
+        "position": 33,
+        "position_7d_ago": 32,
+        "delta": -1,
+        "volume": 1300,
+        "landing_page": "https://iconfit.asia/"
+      },
+      {
+        "keyword": "exercise classes for beginners",
+        "position": 46,
+        "position_7d_ago": 46,
+        "delta": 0,
+        "volume": 10,
+        "landing_page": "https://iconfit.asia/mobility-class/"
+      }
+    ]
+  }
+}
